@@ -67,7 +67,7 @@ Console.WriteLine($"Il y a {Classe1.eleves.Count} éléves en  {Classe1.nomClass
 foreach (var student in Classe1.eleves.OrderBy(student=>student.Size ))  // ici on a le format prenom nom taille en cm verification 
 {
     if (student.Size > tailleMoyenne && student.AdressDetails.City == "Nantes" )
-       Console.WriteLine($" {student.Firstname} -  {student.Size} m"); // format affichage :  First - Size
+       Console.WriteLine($" {student.Firstname} -   {(student.Size/100.00):F2} m"); // format affichage :  First - Size
 }
 
 #endregion
