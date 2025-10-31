@@ -47,6 +47,7 @@ les voitrue vendue sont associé a un cleint pour gere la garantie
 sir m'outil je doit pouvoir recup la liste de voiture , l'etaty vendu ou a vendre , si elle ssont vendu a qui (contact du client nom prenon , num , email)
 il y a le prix des voiture HT et TTC TVA de 20% 
 j'aurais la source de données CSV que je doit rentrer dans la base de donnée  !!! a nepas rentree plusieur fois !!!!!
+rendu sur GIT
 
 
 
