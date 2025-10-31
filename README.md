@@ -1,5 +1,5 @@
 
-
+```
 / singleton (instensier un servcie une fois une connexion qui servira tout le long du code) 
 /* Configurer les service (dans le singleton)
  *ici on autorise les var
@@ -36,4 +36,18 @@
  * son inverse est rolback (pour annuler la transaction)
  *
  * 
+
  */
+
+```
+
+
+je suis un concescionaire d evoiture je possede un parc de plusieur voiture mon fournisseur me fournit d'ailleur les données necessair epour enregistres les voiture je dois avoir un nouveau logiciel qui reportorie la conssetion, il y a lels voiture que je vend et les voiture que j'ai vendu:
+les voitrue vendue sont associé a un cleint pour gere la garantie 
+sir m'outil je doit pouvoir recup la liste de voiture , l'etaty vendu ou a vendre , si elle ssont vendu a qui (contact du client nom prenon , num , email)
+il y a le prix des voiture HT et TTC TVA de 20% 
+j'aurais la source de données CSV que je doit rentrer dans la base de donnée  !!! a nepas rentree plusieur fois !!!!!
+
+
+
+ "
